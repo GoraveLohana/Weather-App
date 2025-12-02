@@ -1,0 +1,261 @@
+body {
+    background-color: #FAFAFA;
+    display: flex;
+    justify-content: center;
+    font-family: sans-serif;
+}
+
+.card {
+    width: 35%;
+    height: 700px;
+    border-radius: 25px;
+    background-image: linear-gradient(to bottom right, rgb(110, 206, 206), rgb(0, 112, 156));
+    margin-top: 50px;
+}
+
+.weather {
+    display: none;
+}
+
+.searchbar {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.search {
+    width: 340px;
+    height: 60px;
+    border-radius: 40px;
+    border: none;
+    outline: none;
+    padding-left: 20px;
+    font-size: 20px;
+    margin-top: 40px;
+}
+
+.searchbtn {
+    width: 60px;
+    height: 60px;
+    border-radius: 40px;
+    margin-left: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: white;
+    margin-top: 40px;
+    border: none;
+}
+
+.searchbtn:hover {
+    cursor: pointer;
+}
+
+.searchIcon {
+    width: 25px;
+    height: 25px;
+}
+
+.weatherIcon img {
+    width: 120px;
+    height: 120px;
+    margin-top: 50px;
+}
+
+.temp,
+.city,
+.weatherIcon,
+.humidityDiv,
+.windDiv {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.additional_info,
+.additional_info_titles {
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.temp h1 {
+    color: white;
+    font-size: 70px;
+    font-weight: 600;
+}
+
+.city h2 {
+    color: white;
+    font-size: 50px;
+    font-weight: 400;
+    margin-top: -35px;
+}
+
+.additional_info img {
+    width: 35px;
+    height: 35px;
+}
+
+.additional_info h3 {
+    color: white;
+    font-size: 30px;
+    font-weight: 200;
+    margin-left: 10px;
+}
+
+.additional_info_titles h4 {
+    color: white;
+    font-weight: 100;
+    margin-top: -25px;
+    padding-right: 10px;
+}
+
+.error p {
+    color: white;
+    font-weight: 100;
+    text-align: left;
+    margin-left: 35px;
+    font-size: 25px;
+    display: none;
+}
+
+.info-container {
+    display: flex;
+    justify-content: space-evenly;
+    margin-top: 20px;
+}
+
+.info-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.info-icon {
+    width: 35px;
+    height: 35px;
+}
+
+.info-value {
+    color: white;
+    font-size: 25px;
+    margin-top: 8px;
+}
+
+.info-title {
+    color: white;
+    font-size: 16px;
+    margin-top: 3px;
+}
+
+@media (max-width: 1024px) {
+    .card {
+        width: 55%;
+        height: auto;
+        padding-bottom: 40px;
+    }
+
+    .search {
+        width: 260px;
+        height: 55px;
+        font-size: 18px;
+    }
+
+    .searchbtn {
+        width: 55px;
+        height: 55px;
+    }
+
+    .temp h1 {
+        font-size: 55px;
+    }
+
+    .city h2 {
+        font-size: 40px;
+    }
+}
+
+@media (max-width: 768px) {
+    .card {
+        width: 75%;
+        height: auto;
+        margin-top: 30px;
+    }
+
+    .searchbar {
+        flex-direction: row;
+        justify-content: center;
+        gap: 10px;
+    }
+
+    .search {
+        width: 70%;
+    }
+
+    .additional_info,
+    .additional_info_titles {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        gap: 5px;
+    }
+
+    .additional_info img {
+        margin-bottom: 5px;
+    }
+}
+
+@media (max-width: 480px) {
+    .card {
+        width: 95%;
+        border-radius: 20px;
+    }
+
+    .searchbar {
+        flex-direction: row;
+        justify-content: center;
+        gap: 10px;
+    }
+
+    .search {
+        width: 70%;
+        height: 45px;
+        font-size: 16px;
+    }
+
+    .searchbtn {
+        width: 45px;
+        height: 45px;
+    }
+
+    .temp h1 {
+        font-size: 45px;
+    }
+
+    .city h2 {
+        font-size: 30px;
+    }
+
+    .weatherIcon img {
+        width: 90px;
+        height: 90px;
+    }
+
+    .additional_info,
+    .additional_info_titles {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    .additional_info h3 {
+        font-size: 22px;
+    }
+
+    .info-container {
+        flex-direction: column;
+        gap: 25px;
+    }
+}
